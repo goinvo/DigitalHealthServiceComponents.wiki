@@ -52,11 +52,27 @@ Please email us feedback: hello@goinvo.com.
 
 ***
 
+**Careplanning**
+
+***
+
 **Treatment Agent** provides evidence-driven, standards of care for conditions (based on each diagnosis).
 
 ***
 
 **Diagnosis Agent** looks at health data, symptoms, and patterns to identify specific conditions and diagnosis. Working independently of the patient, or with the patient, or with the entire care team, ratchets up the quality and accuracy of the diagnosis. 
+
+***
+
+**Bioassay explained** in 5th grade level, labs explanation [how is this different from result summary?]
+**Biometrics explained**
+
+***
+
+**Condition Health Education**
+**Population Health Education**
+
+***
 
 ***
 
@@ -72,25 +88,15 @@ The patient is most under used health sensor in the entire healthcare system. 
 
 Patient feelings, pain, environment, symptoms, and experiences can be captured in short, structured data through low-burden methods (such as voice, multi-second reporting, sound snippets, etc). The PRO Pump is the PRO collection service, which is critical for closing the learning health system loop.
 
-***
-An **Intervention Engine** uses patient health projections and relevant recommendations to care plan in near-real time. Intervention services feed digital care plans with personal health content and metrics, and behave autonomously or in-conjunction with medical providers.   
-Poster: https://www.goinvo.com/old/images/features/careplans/part3/intervention_engine_poster_final.pdf
+[formerly PRO Pump]
 
 ***
 
-**Patient Behavior Model** is a psychologic, biologic, and environmental-based model of how a human acts and what stimulus they may best respond to. Personalized behavior interventions, based on a feedback loop of PRDs, physical and voice activities, and known conditions,  
+**Patient Data Use Agreement (pDUA)** is a contract between the patient and a service provider that states in clear, simple language or graphics, how data will be used and accessed. The pDUA is evidence for patients of how the service provider’s will use, or not use, their information. More than just terms & conditions, the pDUA gives options for the terms of the agreement itself. It allows everyone to assess the trustworthiness and practices of a third party service. Options also include how data is transitioned, if the agreement is terminated. Patients need to be on the same legal altitude as healthcare services, apps, and hospitals. A binding data contract, governed by the patients, is critical to putting patients in control and protecting patients from corporate overreach.
 
-***
-
-**Clinical Decision Support (CDS)** services... Tools for patients and clinicians that aid in decision-making with diagnosis, treatment, and care planning. Models based on personal information and peer-reviewed evidence of many-like people, reveal options on how to diagnose or treat a condition or warn of possible futures.
-
-  An example is the Mayo Clinic Statin CDS: https://statindecisionaid.mayoclinic.org/ 
-
-***
-
-Health Score is a data-driven summary (in a single number) of a person’s health risk. It’s based on a person’s determinants of health and aids health decision making at the individual and population levels. Over time, a health score indicates a person’s health and well-being, and suggests ways to improve the score.  
-
-Reference: https://en.m.wikipedia.org/wiki/Health_Score
+  References: 
+datauseagreement.org 
+1 pager:   https://www.healthcareitnews.com/news/why-patients-and-providers-need-model-patient-data-use-agreement 
 
 ***
 
@@ -110,11 +116,35 @@ Patients can review who has access to their data, and can stop sharing at any ti
 
 ***
 
-**Patient Data Use Agreement (pDUA)** is a contract between the patient and a service provider that states in clear, simple language or graphics, how data will be used and accessed. The pDUA is evidence for patients of how the service provider’s will use, or not use, their information. More than just terms & conditions, the pDUA gives options for the terms of the agreement itself. It allows everyone to assess the trustworthiness and practices of a third party service. Options also include how data is transitioned, if the agreement is terminated. Patients need to be on the same legal altitude as healthcare services, apps, and hospitals. A binding data contract, governed by the patients, is critical to putting patients in control and protecting patients from corporate overreach.
+**Outside Health Services API** integrates with third party health services [Part of PDM]
 
-  References: 
-datauseagreement.org 
-1 pager:   https://www.healthcareitnews.com/news/why-patients-and-providers-need-model-patient-data-use-agreement 
+**EHR, PHR API** forwards data to all stakeholders [Part of PDM, Patient Data Receipt]
+
+***
+
+**Disclaimer**
+
+***
+
+An **Intervention Engine** uses patient health projections and relevant recommendations to care plan in near-real time. Intervention services feed digital care plans with personal health content and metrics, and behave autonomously or in-conjunction with medical providers.   
+Poster: https://www.goinvo.com/old/images/features/careplans/part3/intervention_engine_poster_final.pdf
+
+***
+
+**Patient Behavior Model** is a psychologic, biologic, and environmental-based model of how a human acts and what stimulus they may best respond to. Personalized behavior interventions, based on a feedback loop of PRDs, physical and voice activities, and known conditions,  
+
+***
+
+**Clinical Decision Support (CDS)** services... Tools for patients and clinicians that aid in decision-making with diagnosis, treatment, and care planning. Models based on personal information and peer-reviewed evidence of many-like people, reveal options on how to diagnose or treat a condition or warn of possible futures.
+
+  An example is the Mayo Clinic Statin CDS: https://statindecisionaid.mayoclinic.org/ 
+
+***
+
+Health Score is a data-driven summary (in a single number) of a person’s health risk. It’s based on a person’s determinants of health and aids health decision making at the individual and population levels. Over time, a health score indicates a person’s health and well-being, and suggests ways to improve the score.  
+
+Reference: https://en.m.wikipedia.org/wiki/Health_Score
+
 
 ***
 
