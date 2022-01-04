@@ -25,11 +25,14 @@ Please email us feedback: hello@goinvo.com.
 
 ***
 
-**Health Summary**
+**Health Picture** is a patient's overall health status in one picture.
 
 ***
 
-**Result Summary**
+**Result Summary** is the return of information summary from a lab or test or wearable device.
+
+
+**Result Detail** is the detailed biometric or lab report.
 
 ***
 
