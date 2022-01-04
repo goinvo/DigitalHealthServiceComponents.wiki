@@ -103,6 +103,7 @@ datauseagreement.org 
 A **Consent** process shows and tells the patient about the purpose, benefits, and risks of the medical activity they’re about to engage in. To proceed in using the product or completing the intervention, the patient needs to agree to participating and understands the pros and cons of participating.
 
   Guide to Designing Consent: https://www.goinvo.com/vision/patient-centered-consent/
+
   Sage Bionetworks Consent Toolkit: https://sagebionetworks.org/tools_resources/elements-of-informed-consent/
 
 ***
@@ -127,6 +128,7 @@ Patients can review who has access to their data, and can stop sharing at any ti
 ***
 
 An **Intervention Engine** uses patient health projections and relevant recommendations to care plan in near-real time. Intervention services feed digital care plans with personal health content and metrics, and behave autonomously or in-conjunction with medical providers.   
+
 Poster: https://www.goinvo.com/old/images/features/careplans/part3/intervention_engine_poster_final.pdf
 
 ***
@@ -141,7 +143,7 @@ Poster: https://www.goinvo.com/old/images/features/careplans/part3/intervention_
 
 ***
 
-Health Score is a data-driven summary (in a single number) of a person’s health risk. It’s based on a person’s determinants of health and aids health decision making at the individual and population levels. Over time, a health score indicates a person’s health and well-being, and suggests ways to improve the score.  
+**Health Score** is a data-driven summary (in a single number) of a person’s health risk. It’s based on a person’s determinants of health and aids health decision making at the individual and population levels. Over time, a health score indicates a person’s health and well-being, and suggests ways to improve the score.  
 
 Reference: https://en.m.wikipedia.org/wiki/Health_Score
 
@@ -157,6 +159,31 @@ Reference: https://en.m.wikipedia.org/wiki/Health_Score
 ***
 
 **Patient Data Receipt (PDR)** is a digital record, a data record, of what happened at an encounter. Every clinical visit, every reading from a wearable, and all activity is digitally captured. The transaction between the service(s) and that patient is recorded in a PDR, and sent to the patient and legally required parties.   
+
+***
+
+**Standard Patient Health Record**
+
+***
+
+**Financial Data**
+
+**EHR Data**
+
+**Study Data** such as SDoH questions, onboarding questionnaires, etc.
+
+**Wearables Data**
+
+**Bioassay Data**
+
+**Genome Data**
+
+**Social, Behavioral, Environmental Data**
+
+**Standard Primary Care Core Data** (think US CDI v2+)
+
+**Life Data**
+
 
 ***
 
