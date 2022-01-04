@@ -21,6 +21,32 @@ Please email us feedback: hello@goinvo.com.
 1. involving the patient, family, and clinical teams in each step of the process and
 1. tracking significant data points
 
+**Stakeholder Health Manager** is the front-end service(s) for a care-taker, parent, child or access-approved stakeholder to aid the patient in their care.
+
+***
+
+**Health Summary**
+
+***
+
+**Result Summary**
+
+***
+
+**Financial Trade-offs**
+
+***
+
+**Insurance Coverage**
+
+***
+
+**Costs**
+
+***
+
+**"Advice"**
+
 ***
 
 **Treatment Agent** provides evidence-driven, standards of care for conditions (based on each diagnosis).
