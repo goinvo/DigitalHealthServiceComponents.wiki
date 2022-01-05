@@ -52,7 +52,10 @@ Please email us feedback: hello@goinvo.com.
 
 ***
 
-**Careplanning**
+**Care Plan** is a synthesis of all plans of care produced by the patient and their providers to managea person's health day to day. It serves as a continuous, conceptual framework shared by all of the care team members to guide the patient's care.
+
+
+Reference: https://www.goinvo.com/features/careplans/
 
 ***
 
@@ -65,11 +68,17 @@ Please email us feedback: hello@goinvo.com.
 ***
 
 **Bioassay explained** in 5th grade level, labs explanation [how is this different from result summary?]
-**Biometrics explained**
+
+
+**Biometrics explained** is a summary of a patient's body measurements, physiological characteristics, and calculations, presented in an understandable story.
+
+References:
+https://en.wikipedia.org/wiki/Biometrics
 
 ***
 
 **Condition Health Education**
+
 **Population Health Education**
 
 ***
@@ -89,6 +98,10 @@ The patient is most under used health sensor in the entire healthcare system. 
 Patient feelings, pain, environment, symptoms, and experiences can be captured in short, structured data through low-burden methods (such as voice, multi-second reporting, sound snippets, etc). The PRO Pump is the PRO collection service, which is critical for closing the learning health system loop.
 
 [formerly PRO Pump]
+
+References:
+https://www.goinvo.com/vision/open-pro/
+![](https://dd17w042cevyt.cloudfront.net/images/features/open-pro/platform.jpg?w=200)
 
 ***
 
