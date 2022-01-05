@@ -179,7 +179,9 @@ Reference: https://en.m.wikipedia.org/wiki/Health_Score
 
 ***
 
-**Standard Patient Health Record**
+**Standard Patient Health Record** is a nationally shared and consistent definition of health data (structure, terminology, content) for the US and planet. It's a specification that contains definitions for all critical patient information such as ID, emergency care, primary care, oncology care, with future extensions for representing human biology, behavior, environment, and social circumstances in code.
+
+Reference: http://standardhealthrecord.org/
 
 ***
 
