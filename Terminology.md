@@ -101,14 +101,18 @@ Patient feelings, pain, environment, symptoms, and experiences can be captured i
 
 References:
 https://www.goinvo.com/vision/open-pro/
+
 ![](https://dd17w042cevyt.cloudfront.net/images/features/open-pro/platform.jpg?w=200)
 
 ***
 
-**Patient Data Use Agreement (pDUA)** is a contract between the patient and a service provider that states in clear, simple language or graphics, how data will be used and accessed. The pDUA is evidence for patients of how the service provider’s will use, or not use, their information. More than just terms & conditions, the pDUA gives options for the terms of the agreement itself. It allows everyone to assess the trustworthiness and practices of a third party service. Options also include how data is transitioned, if the agreement is terminated. Patients need to be on the same legal altitude as healthcare services, apps, and hospitals. A binding data contract, governed by the patients, is critical to putting patients in control and protecting patients from corporate overreach.
+**Patient Data Use Agreement (pDUA)** is a contract between the patient and a service provider that states in clear, simple language or graphics, how data will be used and accessed.
+
+The pDUA is evidence for patients of how the service provider’s will use, or not use, their information. More than just terms & conditions, the pDUA gives options for the terms of the agreement itself. It allows everyone to assess the trustworthiness and practices of a third party service. Options also include how data is transitioned, if the agreement is terminated. Patients need to be on the same legal altitude as healthcare services, apps, and hospitals. A binding data contract, governed by the patients, is critical to putting patients in control and protecting patients from corporate overreach.
 
   References: 
 datauseagreement.org 
+
 1 pager:   https://www.healthcareitnews.com/news/why-patients-and-providers-need-model-patient-data-use-agreement 
 
 ***
@@ -202,7 +206,11 @@ Reference: https://en.m.wikipedia.org/wiki/Health_Score
 
 **Common Data Elements**
 
-Human and machine-readble definitions (key terms or concepts) of health data elements used to describe human biology, activity, and scenarios. A data element is like an attribute, which then maps to a value or set of values.   Standard Health Record: http://standardhealthrecord.org/ https://github.com/standardhealth  NIH Common Data Elements: https://cde.nlm.nih.gov/home
+Human and machine-readable definitions (key terms or concepts) of health data elements used to describe human biology, activity, and scenarios. A data element is like an attribute, which then maps to a value or set of values.
+
+   Standard Health Record: http://standardhealthrecord.org/ https://github.com/standardhealth
+
+  NIH Common Data Elements: https://cde.nlm.nih.gov/home
 
 ***
 
