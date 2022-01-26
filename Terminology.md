@@ -1,12 +1,8 @@
 The **Digital Health Connections model** is a representation of the system of services that can make up digital health software.
 
-Much like the OSI model (https://en.wikipedia.org/wiki/OSI_model), the Digital Health Connections components is a stack of common services, functions, protocols, elements and terms.  The model partitions the information flow into 10 abstraction layers, from the common data elements to the highest level of representation of information occurs, with the Patient Health Manager.
+We need a common set of words, terms, and definitions to describe the common services, functions, and elements. Below is the start of **defining the terms**.
 
-  Questions and issues: This is represented as a linear stack or flow. However, it’s not linear or completely hierarchal. Do you have any suggestions on showing non-linearity?  
-Trauma, surgery, and other medical disciplines may prescribe to parts of this model. We need to show those disciplines in the model.  
-
-This is an open source project (https://github.com/goinvo/DigitalHealthServiceComponents), licensed under the Apache 2.0 license.
-Please email us feedback: hello@goinvo.com.
+Send feedback to: hello@goinvo.com.
 
 *** 
 
