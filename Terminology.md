@@ -10,7 +10,7 @@ Please email us feedback: hello@goinvo.com.
 
 *** 
 
-## Making terms rules: 1 line definition a high schooler can understand, followed by 2-3 sentences of details, ending with 1-2 real, visual examples + references.
+## Rules for Terms: 1 line definition a high schooler can understand, followed by 2-3 sentences of details, ending with 1-2 real, visual examples + references.
 
 
 **Patient Health Manager** is the primary self-care front-end service(s) on an individual’s mobile phone that empowers them to take action for their health through:
