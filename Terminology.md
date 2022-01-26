@@ -170,7 +170,7 @@ Reference: https://en.m.wikipedia.org/wiki/Health_Score
 **Patient Data Manager (PDM)** is a digital service working on behalf of a patient to continually find, retrieve, add, edit, correct, and normalize data and construct a person’s longitudinal health record. Because a patient’s data comes from many places, the PDM takes it and puts it into the same place (one, comprehensive health record).    
 
 Visual process diagram:
-![]https://github.com/goinvo/DigitalHealthServiceComponents/blob/main/design/concepts/PDReceipt_PDM_PDUA_StdPHR.png
+![](https://github.com/goinvo/DigitalHealthServiceComponents/blob/main/design/concepts/PDReceipt_PDM_PDUA_StdPHR.png)
 
 
 ***
