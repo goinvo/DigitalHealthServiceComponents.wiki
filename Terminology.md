@@ -90,13 +90,13 @@ https://en.wikipedia.org/wiki/Biometrics
 
 ***
 
-**Patient-Reported Health Data (PRDs)** is any status of a patient’s health coming directly from the patient, without any interpretation or interference.  
+**Patient Generated Health Data (PGHD)** is any status of a patient’s health coming directly from the patient, without any interpretation or interference.  
 
 The patient is most under used health sensor in the entire healthcare system.  
 
 Patient feelings, pain, environment, symptoms, and experiences can be captured in short, structured data through low-burden methods (such as voice, multi-second reporting, sound snippets, etc). The PRO Pump is the PRO collection service, which is critical for closing the learning health system loop.
 
-[formerly PRO Pump]
+_[formerly PRO Pump, Patient-Reported Health Data (PRDs)]_
 
 References:
 https://www.goinvo.com/vision/open-pro/
