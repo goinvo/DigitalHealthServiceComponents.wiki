@@ -2,7 +2,7 @@ The **Digital Health Connections model** is a representation of the system of se
 
 We need a common set of words, terms, and definitions to describe the common services, functions, and elements. Below is the start of **defining the terms**.
 
-Send feedback to: hello@goinvo.com.
+Send feedback to: hello@goinvo.com.f
 
 *** 
 
@@ -182,7 +182,7 @@ Visual process diagram:
 
 ***
 
-**Standard Patient Health Record** is a nationally shared and consistent definition of health data (structure, terminology, content) for the US and planet. It's a specification that contains definitions for all critical patient information such as ID, emergency care, primary care, oncology care, with future extensions for representing human biology, behavior, environment, and social circumstances in code.
+**Standard Patient Health Record** is a digital "twin" of the patient in code, based on a nationally shared and consistent definition of health data (structure, terminology, content) for the US and planet. It is the gold source data for a patient's health. The standard patient health record specification contains definitions for all critical patient information such as ID, emergency care, primary care, oncology care, with future extensions for representing human biology, behavior, environment, and social circumstances in code.
 
 Reference: http://standardhealthrecord.org/
 
